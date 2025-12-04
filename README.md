@@ -32,7 +32,7 @@ The workflow retrieves user records from Supabase and composes a contextual, fri
 ## 🔗 Technologies Used
 
 - n8n - workflow automation
-- OpenAI
+- OpenAI (o4-mini)
 - Supabase - storage for user and memory data
 - Telegram Bot API
 
